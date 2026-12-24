@@ -3,13 +3,13 @@
     <channel>
         <title>NeatMail</title>
         <item>
-            <title>0.2.2</title>
-            <pubDate>Thu, 24 Dec 2026 12:44:42 +0800</pubDate>
-            <sparkle:version>4</sparkle:version>
-            <sparkle:shortVersionString>0.2.2</sparkle:shortVersionString>
+            <title>0.2.3</title>
+            <pubDate>Thu, 24 Dec 2026 15:20:50 +0800</pubDate>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>0.2.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/yangxiaobinhaoshuai/app-releases/releases/download/neatmail-v0.2.2/NeatMail-0.2.2.zip" length="19778133" type="application/octet-stream" sparkle:edSignature="9Qn6w3XZCSmVAxRdotzsClFXapheHjjIM222MhktRnq+AEqb3RQyAOMqPyEoIxYrBPXQSKZ+gGJgWb1xYrnwBw=="/>
+            <enclosure url="https://github.com/yangxiaobinhaoshuai/app-releases/releases/download/neatmail-v0.2.3/NeatMail-0.2.3.zip" length="19788684" type="application/octet-stream" sparkle:edSignature="xaljwa0o3NLFs8hTDdHtwhQbbNAK2QtRcjmpmyf0tbTltJYP47LkT4nplseWOiTsUNuW/DTpLrYVa646lOulCg=="/>
         </item>
     </channel>
 </rss>
