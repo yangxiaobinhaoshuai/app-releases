@@ -1,0 +1,15 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>5KG</title>
+        <item>
+            <title>0.1.0</title>
+            <pubDate>Fri, 25 Dec 2026 14:14:00 +0800</pubDate>
+            <sparkle:version>261225141135</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/yangxiaobinhaoshuai/app-releases/releases/download/5kg-v0.1.0-261225141135/5KG-0.1.0.zip" length="31060592" type="application/octet-stream" sparkle:edSignature="6C64T7XCaIiBqLPXNRc+2b1Ru9p09zygUogEVHV107SYGCuP7MEw5xdZ0fvRCzLpRSonWjGqGSlI3S9i9SP2Cw=="/>
+        </item>
+    </channel>
+</rss>
