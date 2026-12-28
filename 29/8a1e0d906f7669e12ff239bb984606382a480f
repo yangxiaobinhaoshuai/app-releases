@@ -1,0 +1,19 @@
+neatmail/appcast.xml
+  s_0fa720e93800a2::t_f4ce1b61a3ebaf 6-9,12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "298a1e0d906f7669e12ff239bb984606382a480f",
+  "prompts": {},
+  "sessions": {
+    "s_0fa720e93800a2": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "30e234ac-bad4-4e02-bfd8-66447721ddea",
+        "model": "default"
+      },
+      "human_author": "yangxiaobin01 <yangxiaobin01@zuoyebang.com>"
+    }
+  }
+}
