@@ -3,13 +3,13 @@
     <channel>
         <title>5KG</title>
         <item>
-            <title>26.1228.3</title>
-            <pubDate>Mon, 28 Dec 2026 21:02:30 +0800</pubDate>
-            <sparkle:version>261228205934</sparkle:version>
-            <sparkle:shortVersionString>26.1228.3</sparkle:shortVersionString>
+            <title>26.1228.4</title>
+            <pubDate>Mon, 28 Dec 2026 23:19:13 +0800</pubDate>
+            <sparkle:version>261228231608</sparkle:version>
+            <sparkle:shortVersionString>26.1228.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/yangxiaobinhaoshuai/app-releases/releases/download/5kg-v26.1228.3/5KG-26.1228.3.zip" length="37460153" type="application/octet-stream" sparkle:edSignature="1seksYQMYS/qkIRqF4h8b4SoB9gpBn6Pu2Y/1IZe6VCXAwlwqBpSKP4C+xo8pMK8br5Wg+BTXwLkroNdaGL0Bw=="/>
+            <enclosure url="https://github.com/yangxiaobinhaoshuai/app-releases/releases/download/5kg-v26.1228.4/5KG-26.1228.4.zip" length="37811230" type="application/octet-stream" sparkle:edSignature="IPSKQkmdNae/iFlAHmAFOVSxoKq6Z/moniNkkRfm3+rIzHI5EwKEVBPulGkCASYL+C/JFgOOxXbWe1Y17Fj/AQ=="/>
         </item>
     </channel>
 </rss>
